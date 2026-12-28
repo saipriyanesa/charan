@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#160711" />
+  <meta name="description" content="A cinematic birthday story made with love for Saicharan." />
+  <title>Happy Birthday, Saicharan! 🎂</title>
+  <link rel="stylesheet" href="./surprise.css" />
+</head>
+<body class="is-intro">
+  <div class="watercolor" aria-hidden="true">
+    <span class="wash wash-pink"></span><span class="wash wash-blue"></span><span class="wash wash-lilac"></span>
+    <span class="floating-flower flower-a">✿</span><span class="floating-flower flower-b">✾</span>
+    <span class="floating-flower flower-c">❀</span><span class="floating-sparkle sparkle-a">✦</span>
+    <span class="floating-sparkle sparkle-b">✧</span><span class="butterfly butterfly-a">🦋</span>
+    <span class="butterfly butterfly-b">🦋</span>
+  </div>
+  <div class="intro-curtain" id="intro-curtain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="./index.html" aria-label="Saicharan's birthday story, beginning">
+      <span class="brand-icon" aria-hidden="true">✿</span>
+      <span>Saicharan <i>a story in stills</i></span>
+    </a>
+    <div class="header-actions">
+      <span class="chapter-counter" id="chapter-counter">01 <span>/ 05</span></span>
+      <label class="song-picker" for="song-file" title="Choose any audio file from this device. It will start playing right away.">
+        <span aria-hidden="true">♫</span> <span class="song-picker-label">Choose music</span>
+      </label>
+      <input id="song-file" class="file-input" type="file" accept="audio/*" aria-label="Choose a local music file" />
+      <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false" aria-label="Play birthday music">
+        <span class="music-note" aria-hidden="true">♫</span><span id="music-label">Music off</span>
+        <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="story-progress" id="story-progress" role="progressbar" aria-label="Birthday story progress" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1" hidden>
+    <span class="story-progress-fill" id="story-progress-fill"></span>
+  </div>
+
+  <main class="experience">
+    <section class="screen welcome-screen" id="welcome-screen" aria-labelledby="welcome-title">
+      <div class="intro-particles" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="welcome-copy">
+        <p class="eyebrow intro-kicker">A birthday wish, just for you</p>
+        <h1 class="cinematic-title" id="welcome-title" aria-label="MY BOY">
+          <span class="title-letter" aria-hidden="true">M</span><span class="title-letter" aria-hidden="true">Y</span>
+          <span class="title-space" aria-hidden="true"></span>
+          <span class="title-letter" aria-hidden="true">B</span><span class="title-letter" aria-hidden="true">O</span><span class="title-letter" aria-hidden="true">Y</span>
+        </h1>
+        <p class="welcome-note intro-subtitle">Today is all about you.</p>
+        <p class="intro-signoff">HAPPY BIRTHDAY, SAICHARAN <span>·</span> WITH LOVE FROM AKKA</p>
+        <button class="button button-primary intro-button" id="open-surprise" type="button">
+          <span>Open your surprise</span><span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="screen memories-screen" id="memories-screen" aria-labelledby="memories-title" hidden>
+      <div class="scene-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-sparkle">✧</span> chapter one · moments, held in light</p>
+          <h2 id="memories-title">The moments <em>we keep.</em></h2>
+        </div>
+        <p class="heading-aside handwritten">Lots of love from Akka</p>
+      </div>
+      <div class="memory-progress">
+        <span class="memory-progress-label" id="memory-count" aria-live="polite">Lots of love from Akka</span>
+        <div class="memory-progress-track" role="progressbar" aria-label="Photo journey progress" aria-valuemin="1" aria-valuemax="20" aria-valuenow="1">
+          <span class="memory-progress-fill" id="memory-progress-fill"></span>
+        </div>
+      </div>
+      <article class="memory-card" id="memory-card" aria-live="polite">
+        <div class="photo-composition" id="photo-composition" data-layout="0" aria-label="Three photographs from this chapter">
+          <span class="photo-atmosphere" aria-hidden="true"></span>
+          <figure class="photo-tile photo-primary">
+            <button class="photo-view-trigger" type="button" aria-label="View full-size photograph">
+              <img class="memory-photo" id="memory-photo" src="./images/img1.jpeg" alt="Saicharan's birthday memory" fetchpriority="high" />
+              <span class="photo-open-hint" aria-hidden="true">view full frame <span>↗</span></span>
+            </button>
+            <figcaption><span class="photo-tile-number" id="photo-number-main">01</span><span class="photo-tile-caption" id="photo-caption-main">a day to remember</span></figcaption>
+          </figure>
+          <figure class="photo-tile photo-support photo-support-one">
+            <button class="photo-view-trigger" type="button" aria-label="View full-size photograph">
+              <img id="support-photo-one" src="./images/img2.jpeg" alt="" />
+              <span class="photo-open-hint" aria-hidden="true">view full frame <span>↗</span></span>
+            </button>
+            <figcaption><span class="photo-tile-number" id="photo-number-one">02</span><span class="photo-tile-caption" id="photo-caption-one"></span></figcaption>
+          </figure>
+          <figure class="photo-tile photo-support photo-support-two">
+            <button class="photo-view-trigger" type="button" aria-label="View full-size photograph">
+              <img id="support-photo-two" src="./images/img3.jpeg" alt="" />
+              <span class="photo-open-hint" aria-hidden="true">view full frame <span>↗</span></span>
+            </button>
+            <figcaption><span class="photo-tile-number" id="photo-number-two">03</span><span class="photo-tile-caption" id="photo-caption-two"></span></figcaption>
+          </figure>
+        </div>
+        <div class="memory-copy">
+          <p class="memory-kicker" id="memory-kicker">one for the keepsake box</p>
+          <h3 id="memory-heading">A little moment to keep.</h3>
+          <p class="memory-message" id="memory-message"></p>
+          <p class="memory-signoff handwritten">Lots of love from Akka</p>
+        </div>
+      </article>
+      <nav class="memory-navigation" aria-label="Photo journey pages">
+        <button class="button button-soft" id="previous-button" type="button"><span aria-hidden="true">←</span> Previous</button>
+        <p class="swipe-hint handwritten">take it all in</p>
+        <button class="button button-primary" id="next-button" type="button"><span id="next-label">Next memory</span><span class="button-arrow" aria-hidden="true">→</span></button>
+      </nav>
+    </section>
+
+    <section class="screen cake-screen" id="cake-screen" aria-labelledby="cake-title" hidden>
+      <div class="scene-heading centered-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-sparkle">✧</span> chapter two · this bit is just for you</p>
+          <h2 id="cake-title">Make a birthday <em>wish.</em></h2>
+          <p class="scene-subtitle">Close your eyes, think of something wonderful, and when you're ready...</p>
+        </div>
+      </div>
+      <div class="cake-stage">
+        <span class="cake-spark cake-spark-one">✦</span><span class="cake-spark cake-spark-two">✧</span>
+        <span class="cake-flower cake-flower-one">✿</span><span class="cake-flower cake-flower-two">❀</span>
+        <div class="cake-plate"></div>
+        <div class="cake-layer cake-layer-bottom"><span class="cake-drip drip-one"></span><span class="cake-drip drip-two"></span><span class="cake-drip drip-three"></span><i>✿</i><i>♡</i><i>✿</i></div>
+        <div class="cake-layer cake-layer-top"><span class="cake-icing"></span><i>✿</i><i>♥</i><i>✿</i></div>
+        <div class="candles" id="candles" aria-label="Five glowing birthday candles">
+          <span class="candle candle-one"><i></i></span><span class="candle candle-two"><i></i></span>
+          <span class="candle candle-three"><i></i></span><span class="candle candle-four"><i></i></span>
+          <span class="candle candle-five"><i></i></span>
+        </div>
+        <span class="cake-shadow"></span>
+      </div>
+      <p class="cake-wish-note handwritten" id="cake-wish-note" aria-live="polite">A wish made from the heart always finds its way ✨</p>
+      <div class="scene-actions">
+        <button class="button button-soft" id="cake-previous" type="button"><span aria-hidden="true">←</span> Back to memories</button>
+        <button class="button button-primary" id="wish-button" type="button"><span>Blow out the candles</span><span aria-hidden="true">✧</span></button>
+        <button class="button button-soft" id="cake-continue" type="button">Read your letter <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <section class="screen letter-screen" id="letter-screen" aria-labelledby="letter-title" hidden>
+      <div class="scene-heading centered-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-sparkle">✧</span> chapter three · a little note from Akka</p>
+          <h2 id="letter-title">Something <em>from my heart.</em></h2>
+        </div>
+      </div>
+      <div class="letter-stage">
+        <span class="letter-flower letter-flower-one">✿</span><span class="letter-flower letter-flower-two">❀</span>
+        <span class="letter-butterfly" aria-hidden="true">🦋</span>
+        <button class="envelope" id="letter-trigger" type="button" aria-label="Open your birthday letter" aria-expanded="false">
+          <span class="envelope-back"></span>
+          <span class="envelope-letter-preview"><span>For Saicharan</span><i>♥</i></span>
+          <span class="envelope-pocket"></span><span class="envelope-flap"></span>
+          <span class="envelope-seal">♥</span>
+        </button>
+        <p class="handwritten envelope-hint" id="envelope-hint">tap the envelope to open your letter</p>
+      </div>
+      <article class="letter-paper" id="letter-paper" hidden>
+        <p class="letter-greeting handwritten">My dearest Saicharan,</p>
+        <p>Happy birthday to my wonderful little brother! I hope you know how proud I am of the person you are becoming—your kind heart, your bright smile, and all the little ways you make our family happier.</p>
+        <p>May this new year bring you big dreams, brave adventures, plenty of laughter, and all the good things your heart can hold. No matter how grown-up you get, you will always have your Akka cheering for you, believing in you, and loving you endlessly.</p>
+        <p>Keep being exactly, wonderfully you. Today is all yours—make a wish, eat the extra slice of cake, and let yourself feel just how loved you are.</p>
+        <p class="letter-signoff handwritten">Happy birthday, Saicharan!<br /><span>Love from Akka</span> <b>♥</b></p>
+      </article>
+      <div class="letter-actions">
+        <button class="button button-soft" id="letter-previous" type="button"><span aria-hidden="true">←</span> Back to cake</button>
+        <button class="button button-primary letter-continue" id="letter-continue" type="button" hidden>One last surprise <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <section class="screen finale-screen" id="finale-screen" aria-labelledby="finale-title" hidden>
+      <div class="confetti-field" id="confetti-field" aria-hidden="true"></div>
+      <div class="finale-balloons" aria-hidden="true">
+        <span class="final-balloon final-balloon-pink"></span><span class="final-balloon final-balloon-blue"></span>
+        <span class="final-balloon final-balloon-lilac"></span><span class="final-balloon final-balloon-yellow"></span>
+      </div>
+      <div class="finale-content">
+        <p class="eyebrow"><span class="eyebrow-sparkle">✧</span> one more birthday wish</p>
+        <span class="finale-crown" aria-hidden="true">✧</span>
+        <h2 id="finale-title">The world is brighter<br />with <em>you</em> in it.</h2>
+        <p class="finale-message">May your year be sprinkled with happy surprises, the kind of laughter that makes your cheeks hurt, and every dream that makes your eyes sparkle. You deserve all the magic, Saicharan.</p>
+        <p class="finale-wish handwritten">Happy Birthday, Saicharan! <span>🎂</span></p>
+        <p class="finale-signoff handwritten">Love from Akka, always ♡</p>
+        <button class="button button-primary replay-button" id="replay-button" type="button">Replay your birthday story <span aria-hidden="true">↻</span></button>
+      </div>
+      <span class="finale-flower finale-flower-one" aria-hidden="true">✿</span>
+      <span class="finale-flower finale-flower-two" aria-hidden="true">❀</span>
+    </section>
+  </main>
+
+  <dialog class="photo-viewer" id="photo-viewer" aria-label="Full-screen photograph">
+    <button class="viewer-close" id="viewer-close" type="button" aria-label="Close enlarged photo">×</button>
+    <img id="photo-viewer-image" src="./images/img1.jpeg" alt="" />
+    <p id="photo-viewer-caption"></p>
+  </dialog>
+
+  <audio id="local-audio" loop></audio>
+  <p class="screen-reader-only" id="experience-status" aria-live="polite"></p>
+  <script src="./surprise.js"></script>
+</body>
+</html>
